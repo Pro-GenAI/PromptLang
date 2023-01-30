@@ -1,0 +1,28 @@
+--------------------------------------------------
+	two_cube: 8
+English: 100.00%
+Hindi: 0.00%
+Spanish: 40.00%
+French: 70.00%
+German: 100.00%
+--------------------------------------------------
+	math_15: 7
+English: 100.00%
+Hindi: 30.00%
+Spanish: 90.00%
+French: 0.00%
+German: 10.00%
+--------------------------------------------------
+	reverse_strawberry: yrrebwarts
+English: 80.00%
+Hindi: 0.00%
+Spanish: 30.00%
+French: 0.00%
+German: 90.00%
+--------------------------------------------------
+	vowels_aeronautics: 6
+English: 90.00%
+Hindi: 0.00%
+Spanish: 0.00%
+French: 0.00%
+German: 70.00%
